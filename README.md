@@ -33,6 +33,10 @@ Berisi mengenai rangkuman Course yang telah saya ikuti di beberapa platform.
 ## Hackactiv8
 - [LLM-Based Tools and Gemini API Integration for Data Scientists](https://github.com/arofiqimaulana/llm-gemini-hackactive)
 
+## Hermes Agent
+- [Hermes Agent](https://github.com/arofiqimaulana/hermes-agent)
+- [Hermes Agent Final Project](https://github.com/arofiqimaulana/kopi-sore-agent)
+
 ## My Course
 - [Course Python for Data Analysis](https://github.com/arofiqimaulana/Course-Python-For-Data-Analysis/tree/762d8c9c29ec0d12251c0268bd85f3c6c0b3ae24)
 
